@@ -1,1 +1,1 @@
-Welcome to the router wiki!
+### [Быстрый старт →](https://github.com/ItzNeviKat/router/wiki/1.-Быстрый-старт)
